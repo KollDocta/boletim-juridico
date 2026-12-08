@@ -1,22 +1,22 @@
 {
-  "edicao": 51,
-  "geradoEm": "2026-11-30T23:56:29.554Z",
+  "edicao": 52,
+  "geradoEm": "2026-12-08T00:20:35.403Z",
   "periodo": {
-    "inicio": "2026-10-31",
-    "fim": "2026-11-30"
+    "inicio": "2026-11-08",
+    "fim": "2026-12-08"
   },
   "totalItens": 23,
   "temas": [
     {
-      "tema": "ATA NOTARIAL",
+      "tema": "ALIENACAO FIDUCIARIA",
       "itens": [
         {
-          "titulo": "A força probante da ata notarial e a sua aplicação ao Direito de Família",
-          "fonte": "migalhas1",
-          "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
-          "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/466271/a-forca-probante-da-ata-notarial-e-sua-aplicacao-ao-direito-de-familia",
-          "sintese": "A ata notarial constitui documento público com presunção de veracidade quanto aos fatos presenciados e narrados pelo notário, produzindo força probante qualificada em matérias de família, como reconhecimento de paternidade, separação consensual e guarda, dispensando assim comprovação posterior e reduzindo litígios, embora reste vedada sua utilização para atos que exijam forma solene específica ou consentimento formal de partes em processos judiciais já iniciados.",
+          "titulo": "Cobrança de IPTU em imóvel com alienação fiduciária é tema do Rádio Decidendi",
+          "fonte": "stj",
+          "fonteNome": "STJ",
+          "data": "2026-11-26",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
+          "sintese": "A alienação fiduciária não transfere responsabilidade tributária pelo IPTU ao credor fiduciário antes da consolidação de propriedade e imissão na posse, pois este não se enquadra nos sujeitos passivos previstos no CTN, impedindo cobrança antecipada e protegendo o garantidor de obrigação que pertence ao proprietário fiduciante.",
           "relevancia": 0.95
         }
       ]
@@ -28,9 +28,9 @@
           "titulo": "A averbação de saneamento na matrícula do imóvel - Provimento 195/25 CNJ",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/registralhas/443728/averbacao-de-saneamento-na-matricula-do-imovel--provimento-195-25-cnj",
-          "sintese": "A averbação de saneamento constitui procedimento registral que permite a correção e regularização de vícios formais ou materiais na matrícula sem necessidade de ação judicial, mediante requerimento instruído com documentação comprobatória, reduzindo custos e tempo no acesso à propriedade regular, conforme disciplinado pelo Provimento 195/25 do CNJ que moderniza os critérios de admissibilidade e competência do oficial registrador.",
+          "sintese": "A averbação de saneamento prevista no Provimento 195/25 CNJ é um procedimento que permite a correção de vícios e irregularidades na matrícula do imóvel diretamente no Registro de Imóveis, sem necessidade de ação judicial, tornando a propriedade negociável e proporcionando segurança jurídica ao proprietário ao regularizar defeitos formais que impediam a circulação do bem no mercado imobiliário.",
           "relevancia": 0.95
         }
       ]
@@ -42,81 +42,86 @@
           "titulo": "O Livro Diário Auxiliar Sob Lente Fiscal: O provimento CNJ 259/26, a fiscalização da \"conformidade tributária\" e os limites da competência correicional sobre notários e registradores",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/468952/o-livro-diario-auxiliar-sob-lente-fiscal-o-provimento-cnj-259-26",
-          "sintese": "O Provimento CNJ 259/26, ao submeter o Livro Diário Auxiliar de notários e registradores à fiscalização de \"conformidade tributária\", extrapola a competência correicional tradicionalmente circunscrita ao controle de legalidade dos atos notariais e registrais, invadindo esfera de competência das autoridades fazendárias, o que gera conflito de atribuições e potencial violação do princípio da independência funcional desses profissionais. O impacto prático radica na exposição dos cartórios a dupla fiscalização contraditória, na possibilidade",
+          "sintese": "SÍNTESE: O Provimento CNJ 259/26 extrapola a competência correicional ao impor fiscalização de \"conformidade tributária\" sobre notários e registradores, invadindo atribuições exclusivas da Administração Tributária e criando responsabilidade administrativa por questões de natureza fiscal que fogem ao controle direto do oficial de justiça, gerando insegurança jurídica e conflito de competências administrativas.",
+          "relevancia": 0.85
+        },
+        {
+          "titulo": "Convergências: programa fortalece parceria entre Corregedoria e tribunais",
+          "fonte": "cnj",
+          "fonteNome": "CNJ Noticias",
+          "data": "2026-12-08",
+          "url": "https://www.cnj.jus.br/convergencias-programa-fortalece-parceria-entre-corregedoria-e-tribunais/",
+          "sintese": "A Corregedoria, órgão de fiscalização e disciplina do Poder Judiciário, aprimora sua atuação supervisória através de programas colaborativos com os tribunais, permitindo maior efetividade no controle de cartórios e condutas de magistrados, o que se reflete na qualidade dos serviços registrais e notariais ofertados ao público usuário.",
           "relevancia": 0.85
         },
         {
           "titulo": "Comunicado CGJ nº 421/2020 - Comunica aos respons&aacute;veis pelas unidades dos Servi&ccedil;os Extrajudiciais de Notas e de Reg",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Comunicado CGJ nº 421/2020 prorrogou até 14 de junho de 2020 a vigência dos Provimentos 07/2020 e 08/2020, mantendo em vigor normas extraordinárias para os serviços notariais e registrais paulistas durante o período de crise sanitária. O impacto prático foi assegurar continuidade operacional e segurança jurídica aos atos notariais e registrais com flexibilizações procedimentais excepcionais enquanto persistisse a situação de emergência.",
+          "sintese": "O Comunicado CGJ nº 421/2020 prorrogou até 14 de junho de 2020 a vigência dos Provimentos 07/2020 e 08/2020, mantendo as normas regulatórias aplicáveis aos serviços extrajudiciais de notas e registros em São Paulo durante o período de excepcionalidade. O impacto prático é a continuidade das medidas administrativas e operacionais já implementadas pelos cartórios, evitando descontinuidades normativas e garantindo segurança jurídica nas transações imobiliárias e notariais.",
           "relevancia": 0.85
         },
         {
           "titulo": "Comunicado CGJ nº 377/2020 - - Comunica aos respons&aacute;veis pelas unidades dos Servi&ccedil;os Extrajudiciais de Notas e de R",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Comunicado CGJ nº 377/2020 prorrogou até 31 de maio de 2020 a vigência dos Provimentos 07/2020 e 08/2020, mantendo em vigor as normas extraordinárias de funcionamento dos serviços extrajudiciais de notas e registro durante a pandemia de COVID-19. O impacto prático foi a continuidade das dispensas de comparecimento presencial, utilização de assinatura eletrônica e prazos estendidos, preservando a segurança sanitária sem paralisação do sistema registral.",
-          "relevancia": 0.95
-        },
-        {
-          "titulo": "Publicação CGJ nº 34/2025 - PLANO DE GESTÃO - PROVIMENTO CGJ Nº 34/2025 - Altera o subitem 14.7.3.2 do Capítulo XIV do Tomo II d",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Provimento CGJ nº 34/2025 autoriza expressamente que responsáveis interinos façam provisionamento de encargos rescisórios nas unidades cartoriais, ampliando a autonomia financeira destes gestores e agilizando a gestão de passivos trabalhistas sem necessidade de aprovação prévia da administração superior.",
-          "relevancia": 0.75
+          "sintese": "O Comunicado CGJ nº 377/2020 prorrogou até 31 de maio de 2020 a vigência dos Provimentos 07/2020 e 08/2020, mantendo em vigor normas extraordinárias para os serviços extrajudiciais de notas e registro em São Paulo durante a pandemia, impactando operacionalmente prazos, procedimentos e atendimento ao público nos cartórios do Estado.",
+          "relevancia": 0.85
         },
         {
           "titulo": "Publicação CGJ nº 62653/2025 - Parecer 205/2025- E - Ementa: SERVIÇO REGISTRAL E NOTARIAL - COMPETÊNCIA PARA APURAÇÃO DE FALTA FUNC",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A Corregedoria estabelece que a apuração de falta funcional cometida por titular em interinidade é competência do Corregedor Permanente da serventia vaga, não do Corregedor da comarca, alinhando-se a precedentes que tratam de interventores, com isso definindo parâmetros claros de jurisdição disciplinar. O impacto prático é eliminar conflitos de competência e garantir que a investigação seja conduzida pela autoridade com maior proximidade e expertise sobre o serviço registral e notarial específico.",
+          "sintese": "A Corregedoria definiu que a competência para apuração de falta funcional cometida por titular em interinidade pertence ao Corregedor Permanente da serventia vaga, estabelecendo parâmetros claros de atuação disciplinar. Na prática, isso impede conflitos de jurisdição entre corregedores e garante processamento célere de condutas irregulares durante períodos de transição administrativa em serventias.",
           "relevancia": 0.95
         },
         {
           "titulo": "Publicação CGJ nº 162/2025 - PLANO DE GESTÃO - PROCESSO Nº 2025/147964 - SÃO PAULO - CORREGEDORIA GERAL DA JUSTIÇA DO ESTADO DE S",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A Publicação CGJ nº 162/2025 estabelece diretrizes de gestão administrativa para cartórios paulistas através de plano estratégico da Corregedoria Geral de Justiça, impactando diretamente na organização, fiscalização e operacionalização dos serviços notariais e registrais no Estado de São Paulo com novas normas procedimentais e critérios de conformidade que afetam cartorários e usuários.",
+          "sintese": "A Publicação CGJ nº 162/2025 estabelece diretrizes de gestão administrativa para a Corregedoria Geral da Justiça de São Paulo, impactando a supervisão dos serviços registrais e notariais através da centralização de procedimentos fiscalizatórios e normativos que afetam diretamente a regularidade das operações nos cartórios de pessoas jurídicas, imóveis e tabelionatos.",
           "relevancia": 0.85
         },
         {
           "titulo": "Publicação CGJ nº 13/2025 - Provimento CG Nº 13/2025 - Acrescenta os subitens 9.2, 9.3, 9.4, 9.5, 9.6 e 9.7 no Capítulo XIV do T",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Provimento CG nº 13/2025 regulamenta o procedimento administrativo para apuração de invalidez de titulares de serventias, estabelecendo ritos específicos (subitens 9.2 a 9.7) que garantem devido processo legal nas Normas de Serviço da Corregedoria Geral da Justiça. A normativa impacta diretamente na segurança jurídica dos profissionais do direito registral e notarial ao formalizar os procedimentos de fiscalização correicional, evitando arbitrariedades e assegurando o direito de def",
+          "sintese": "O Provimento CG nº 13/2025 regulamenta procedimento administrativo específico para apuração de invalidez de titulares perante a CGJ, estabelecendo rito processual que garante devido processo legal e segurança jurídica nas decisões sobre incapacidade funcional. A inovação normativa impacta diretamente cartórios e serviços registrais ao definir critérios e fases processuais claras para destituição de titulares, evitando arbitrariedades e assegurando continuidade administrativa dos ofícios.",
           "relevancia": 0.85
         },
         {
           "titulo": "Publicação CGJ nº 4/2025 - PROVIMENTO CGJ Nº 04/2025 - Altera a redação do subitem 14.6 para 14.5.1, altera a redação do subite",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Provimento CGJ nº 04/2025 estende a obrigatoriedade de provisionamento anual de verbas trabalhistas aos titulares de delegação de serviços notariais e registrais, igualando o regime de responsabilidades financeiras entre delegatários e concessionários, o que impacta diretamente na administração financeira e compliance de cartórios delegados, exigindo planejamento orçamentário preventivo para evitar passivos trabalhistas e possíveis sanções administrativas.",
+          "sintese": "O Provimento CGJ nº 04/2025 estende a obrigatoriedade de provisionamento anual de verbas trabalhistas aos titulares de delegação de serventias, equiparando-os aos proprietários em relação às obrigações de reserva de recursos para encargos laborais, impactando na responsabilidade fiscal e na liquidez financeira das unidades delegadas perante a legislação trabalhista.",
           "relevancia": 0.95
-        },
+        }
+      ]
+    },
+    {
+      "tema": "DESAPROPRIACAO",
+      "itens": [
         {
-          "titulo": "Publicação CGJ nº 123/2021 - PROCESSO DIGITAL Nº 1996/121 _ SÃO PAULO/SP _ CORREGEDORIA GERAL DA JUSTIÇA Parecer nº 123/2021-E - ",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A Corregedoria Geral da Justiça de São Paulo (Parecer 123/2021-E) firma competência do Poder Judiciário para regulamentar funcionamento de cartórios mesmo em restrições sanitárias, reconhecendo serviços extrajudiciais como essenciais, o que garante continuidade operacional do sistema registral independentemente de decretos municipais limitativos. O impacto prático é a prevalência da regulamentação corregedral sobre restrições municipais, assegurando acesso público aos serviços de notas e registro durante crises sanitárias.",
+          "titulo": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
+          "fonte": "stj",
+          "fonteNome": "STJ",
+          "data": "2026-11-27",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
+          "sintese": "O STJ definiu que a ocupação parcial de imóvel pelo poder público não marca o início do prazo prescricional para indenização por desapropriação indireta, afastando a prescrição e viabilizando ações antigas por desapropriação de grande extensão territorial, mesmo após décadas de ocupação inicial.",
           "relevancia": 0.95
         }
       ]
@@ -128,9 +133,9 @@
           "titulo": "Publicação CGJ nº 68376/2024 - EMENTA - EXTRAJUDICIAL. PEDIDO DE PROVIDÊNCIAS. CARTÓRIOS DE PROTESTO. EX-TABELIÃES INTERINOS. EMOLU",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A CGJ nº 68376/2024 estabelece que ex-tabeliães interinos têm direito a perceber emolumentos por atos tributáveis de protesto com pagamento postergado, incidindo o teto remuneratório independentemente da data do ato, modulando os efeitos do Tema 779 do STF. O impacto prático garante segurança jurídica ao viabilizar a quitação retroativa de honorários sem conflito entre direitos adquiridos e limites remuneratórios aplicáveis a serventuários de justiça.",
+          "sintese": "Síntese: A CGJ firmou que ex-tabeliães interinos têm direito a receber emolumentos de atos praticados com pagamento postergado, incidindo o teto remuneratório tanto para atos anteriores quanto posteriores a 21/08/2020, modulando os efeitos do Tema 779/STF. O impacto prático garante segurança jurídica aos notários quanto à percepção de honorários retroativos com limite constitucional, evitando processos sobre direitos adquiridos.",
           "relevancia": 0.95
         }
       ]
@@ -142,9 +147,9 @@
           "titulo": "Quem garante o lastro? O Registro de Títulos e Documentos como concentrador oficial dos ônus sobre bens móveis para a tokenização e a reconciliação de gravames",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469235/quem-garante-o-lastro-o-registro-de-titulos-e-documentos",
-          "sintese": "Síntese: O Registro de Títulos e Documentos funciona como repositório oficial centralizado de gravames sobre bens móveis, garantindo o lastro necessário para tokenização e reconciliação de ônus ao fornecer segurança jurídica quanto à existência e hierarquia de direitos reais. Esse papel institucional é essencial para a confiabilidade de operações com ativos digitais, pois mapeia com precisão a cadeia de gravames que sustenta o valor real dos tokens.",
+          "sintese": "GRAVAME: O Registro de Títulos e Documentos funciona como repositório oficial centralizado dos ônus sobre bens móveis, garantindo a autenticidade do lastro necessário para operações de tokenização ao criar cadeia de custódia registral incontestável e eliminando conflitos de múltiplos gravames através da reconciliação registral obrigatória. Isso reduz riscos de fraude em ativos digitalizados e facilita a securitização de créditos e garantias móveis com segurança jurídica de registro público.",
           "relevancia": 0.95
         }
       ]
@@ -156,10 +161,24 @@
           "titulo": "Herança digital: Inventariante digital e bens digitais patrimoniais e existenciais",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/registralhas/461070/heranca-digital-inventariante-digital-e-bens-digitais-patrimoniais",
-          "sintese": "A herança digital engloba bens patrimoniais (criptomoedas, domínios, contas bancárias online) e existenciais (redes sociais, e-mails) que demandam inventariante especializado para liquidação e sucessão, sendo fundamental a regulação clara sobre acesso a dados criptografados e direitos dos herdeiros ante a recusa das plataformas digitais. O impacto prático exige alteração da legislação sucessória para contemplar a gestão pós-morte de ativos digitais e estabelecer procedimentos registrais específicos, evitando perda patrimonial e violação de dire",
+          "sintese": "A herança digital representa patrimônio e direitos pessoais (contas, criptomoedas, dados) que necessitam de regime sucessório específico com inventariante qualificado, cuja ausência de regulamentação clara no Brasil gera conflito entre direitos hereditários e privacidade digital, impactando praticamente a indisponibilidade de ativos e memória do falecido.",
           "relevancia": 0.95
+        }
+      ]
+    },
+    {
+      "tema": "NOTARIO",
+      "itens": [
+        {
+          "titulo": "Prescrição disciplinar dos notários e registradores à luz da lei 15.509/26: Infrações instantâneas e permanentes e retroatividade da nova disciplina",
+          "fonte": "migalhas1",
+          "fonteNome": "Migalhas NR",
+          "data": "2026-12-08",
+          "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469864/prescricao-disciplinar-de-notarios-efeitos-da-lei-15-509-26",
+          "sintese": "SÍNTESE: NOTÁRIO - Prescrição Disciplinar A Lei 15.509/26 estabelece prazos prescricionais diferenciados para infrações disciplinares de notários e registradores conforme sua natureza (instantânea ou permanente), sendo juridicamente central a discussão sobre a retroatividade da nova disciplina, cujo impacto prático determina se condutas anteriores à lei são julgadas pelo regime anterior ou pela nova legislação, afetando significativamente a segurança jurídica desses profissionais e a validade de processos disciplinares em andamento.",
+          "relevancia": 0.85
         }
       ]
     },
@@ -170,10 +189,19 @@
           "titulo": "Publicação CGJ nº 23/2025 - PORTARIA Nº 23/2025 - EM SUBSTITUIÇÃO A PORTARIA nº 264/2024 - MOGI DAS CRUZES - OFICIAL DE REGISTRO",
           "fonte": "tjsp_ext",
           "fonteNome": "TJSP Extrajud",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A portaria designa novo oficial para responder pela unidade vaga do Registro Civil de Mogi das Cruzes, substituindo a portaria anterior, garantindo continuidade administrativa e legal dos serviços de registro de pessoas naturais e interdições/tutelas, com impacto direto na capacidade de atendimento e validação de atos registrais essenciais à população.",
+          "sintese": "A Portaria nº 23/2025 designa novo oficial para responder pela unidade vaga do Registro Civil de Mogi das Cruzes, substituindo a Portaria nº 264/2024, o que garante a continuidade operacional do serviço notarial e registral essencial para a validade de atos vitais (nascimentos, casamentos, óbitos) e procedimentos de interdição e tutela na comarca.",
           "relevancia": 0.95
+        },
+        {
+          "titulo": "Publicação CGJ nº 19/2025 - PORTARIA Nº 19/2025 - EM SUBSTITUIÇÃO A PORTARIA nº 259/2024 - ITAJOBI - OFICIAL DE REGISTRO CIVIL D",
+          "fonte": "tjsp_ext",
+          "fonteNome": "TJSP Extrajud",
+          "data": "2026-12-08",
+          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
+          "sintese": "O oficial de registro é designado por portaria do tribunal de justiça para responder pela unidade vaga, exercendo cumulativamente funções de registro civil, interdições, tutelas e tabelionato, configurando acumulação legal de serventias que permite eficiência administrativa e continuidade dos serviços registrais mesmo com vacância de cargo. Tal designação tem impacto prático imediato na prestação de atos notariais e registrais, garantindo a segurança jurídica das transações e a validade dos registros civis durante o período de substituição.",
+          "relevancia": 0.85
         }
       ]
     },
@@ -184,37 +212,23 @@
           "titulo": "Outorga conjugal na alienação de bem particular: Entre a dúvida registral e a anulabilidade",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/467300/outorga-conjugal-na-alienacao-de-bem-particular-duvida-registral",
-          "sintese": "A outorga uxória é o consentimento obrigatório da esposa para alienação de bem imóvel do marido (ou vice-versa) quando há comunhão de bens, sendo sua ausência causa de anulabilidade do ato, não de nulidade, gerando dúvida registral sobre a validade do título e impedindo a transferência de propriedade até resolução judicial da questão. O impacto prático é a possibilidade de bloqueio indefinido do imóvel no registro e necessidade de ação anulatória para validação ou desfazimento do negócio.",
+          "sintese": "A outorga uxoria é o consentimento conjugal exigido pela lei para alienação de bem particular do cônjuge, cuja ausência gera não a nulidade do ato, mas sua anulabilidade (CC, arts. 1.647 e 1.649), determinando que cartórios podem registrar a escritura sob ressalva e gerando dúvidas registrais sobre a eficácia do negócio que persistem até eventual ação de anulação, afetando a segurança jurídica e comercializabilidade do imóvel.",
           "relevancia": 0.95
         }
       ]
     },
     {
-      "tema": "PUBLICIDADE",
+      "tema": "PENHORA",
       "itens": [
         {
-          "titulo": "A publicidade registral como epicentro da aquisição da propriedade: Análise da sobreposição de aquisições originárias",
-          "fonte": "migalhas2",
-          "fonteNome": "Registralhas",
+          "titulo": "Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas",
+          "fonte": "stj",
+          "fonteNome": "STJ",
           "data": "2026-11-30",
-          "url": "https://www.migalhas.com.br/coluna/registralhas/432159/publicidade-registral-como-epicentro-da-aquisicao-da-propriedade",
-          "sintese": "A publicidade registral é a base do sistema de aquisição originária de propriedade imóvel, sendo o registro a condição essencial para oposição erga omnes, de modo que conflitos entre aquisições originárias (usucapião, adjudicação) são resolvidos pela prioridade registral, não pela anterioridade do fato gerador, impactando drasticamente a segurança jurídica ao privilegiar a confiança no sistema registral sobre a realidade fática do possuidor.",
-          "relevancia": 0.95
-        }
-      ]
-    },
-    {
-      "tema": "QUALIFICACAO REGISTRAL",
-      "itens": [
-        {
-          "titulo": "Oficina notarial e registral: A designação cadastral como elemento integrativo da qualificação registral",
-          "fonte": "migalhas1",
-          "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
-          "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/466580/oficina-notarial-e-registral-a-designacao-cadastral-como-elemento",
-          "sintese": "A qualificação registral é o exame técnico-jurídico realizado pelo oficial de registro que analisa a documentação apresentada, verificando conformidade legal, legitimidade das partes e clareza da descrição do imóvel, sendo a designação cadastral (matrícula, número do imóvel no cadastro) elemento essencial para integrar essa qualificação e evitar erros de identificação que comprometam a segurança jurídica do registro. Na prática, sem a designação cadastral adequada, o registro pode ser impugnado ou gerar conflitos sucessivos, razão pela qual sua integração na qualificação registral garante con",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
+          "sintese": "A Corte Especial do STJ definirá se a impenhorabilidade de até 40 salários-mínimos em contas bancárias (CPC, art. 833, X) aplica-se a pessoas jurídicas, questão que pode limitar significativamente a execução contra empresas e alterar a segurança jurídica nas execuções, pois a restrição hoje se aplica apenas a pessoas físicas, protegendo seu patrimônio mínimo existencial.",
           "relevancia": 0.95
         }
       ]
@@ -226,18 +240,18 @@
           "titulo": "Controle concentrado e regularização fundiária urbana: Os efeitos urbanísticos das ADIns contra a lei 13.465/17",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/registralhas/456639/controle-e-regularizacao-fundiaria-urbana-adin-contra-a-lei-13-465-17",
-          "sintese": "A Lei 13.465/17, que disciplina a regularização fundiária urbana, foi alvo de diversas ADIns que questionaram sua constitucionalidade, especialmente quanto à flexibilização de requisitos ambientais e urbanísticos; o controle concentrado exercido pelo STF tem impacto direto na efetividade prática da regularização, pois decisões que invalidem dispositivos podem paralisar processos já iniciados ou criar insegurança jurídica para cartórios e beneficiários quanto à titulação de imóveis em áreas consolidadas.",
+          "sintese": "A regularização fundiária urbana pela Lei 13.465/17, apesar de questionada em ADIns, permanece como instrumento constitucional válido para formalizar posses urbanas, produzindo efeitos registrais imediatos mediante procedimento administrativo simplificado que dispensa titulação prévia, ainda que sujeito a controle de legalidade das condições de usucapião.",
           "relevancia": 0.95
         },
         {
           "titulo": "Regularização fundiária rural, registro imobiliário e controle constitucional da Lei 13.465/17",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/registralhas/454650/regularizacao-fundiaria-rural-registro-e-controle-da-lei-13-465-17",
-          "sintese": "A Lei 13.465/17 permitiu a regularização de posses rurais através de procedimentos simplificados perante o Cartório de Registros de Imóveis, dispensando demandas judiciais, mas sua constitucionalidade permanece questionada quanto ao devido processo legal e à proteção de direitos de terceiros, impactando diretamente na segurança jurídica dos títulos expedidos e na eficácia do registro imobiliário como instrumento de garantia de propriedade.",
+          "sintese": "A Lei 13.465/17 permite a regularização fundiária de posses rurais através de procedimentos simplificados, transferindo para o registro imobiliário a responsabilidade pela validação de títulos e eliminando controles prévios do INCRA, o que acelera a formalização mas concentra riscos jurídicos no cartório e gera questionamentos quanto ao respeito ao direito constitucional de propriedade e à função social da terra, especialmente em áreas com conflitos de demarcação.",
           "relevancia": 0.95
         }
       ]
@@ -249,9 +263,9 @@
           "titulo": "Pessoa incapaz realmente não pode fazer testamento? Reflexões contemporâneas sobre as substituições pupilar e quase-pupilar diante da proteção das pessoas com deficiência",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/467603/pessoa-incapaz-realmente-nao-pode-fazer-testamento",
-          "sintese": "A pessoa incapaz absolutamente não pode fazer testamento válido, mas a Lei da Inclusão da Pessoa com Deficiência permite que deficientes mentais com discernimento façam testamento, gerando conflito entre o regime de incapacidade civil clássico e a proteção contemporânea de direitos, o que impacta diretamente na validade de testamentos de pessoas sob curatela. A solução prática passa pela avaliação do discernimento específico para o ato testamentário no momento de sua realização, não pelo estado geral de incapacidade, permitindo maior autonomia sucessória e dignidade para pessoas com defici",
+          "sintese": "A incapacidade para testar não é absoluta conforme a jurisprudência contemporânea, admitindo-se testamentos de incapazes em momentos de lucidez (testamenti factio passiva) e reconhecendo as figuras de substituição pupilar e quase-pupilar como mecanismos de proteção compatíveis com a Convenção sobre Direitos das Pessoas com Deficiência, impactando na possibilidade de inclusão sucessória de pessoas com deficiência sem necessidade de incapacitação integral.",
           "relevancia": 0.95
         }
       ]
@@ -260,21 +274,12 @@
       "tema": "UNIAO ESTAVEL",
       "itens": [
         {
-          "titulo": "Entidade questiona reconhecimento de relações extraconjugais anteriores a 1988",
-          "fonte": "conjur",
-          "fonteNome": "ConJur",
-          "data": "2026-11-30",
-          "url": "https://conjur.com.br/2026-nov-30/entidade-questiona-reconhecimento-de-relacoes-extraconjugais-anteriores-a-1988/",
-          "sintese": "O IBDFAM questiona perante o STF se uniões extraconjugais anteriores a 1988 podem ser reconhecidas retroativamente como união estável, já que antes da CF/88 eram juridicamente concubinato sem direitos sucessórios ou patrimoniais. A decisão impactará milhares de processos sucessórios e partilhas patrimoniais envolvendo relacionamentos pré-1988, podendo gerar insegurança jurídica sobre direitos já consolidados ou desfazer partilhas já realizadas.",
-          "relevancia": 0.95
-        },
-        {
           "titulo": "Registrabilidade da sentença estrangeira de união estável",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-11-30",
+          "data": "2026-12-08",
           "url": "https://www.migalhas.com.br/coluna/registralhas/431121/registrabilidade-da-sentenca-estrangeira-de-uniao-estavel",
-          "sintese": "A sentença estrangeira que reconhece união estável é registrável no cartório de pessoas naturais mediante homologação pelo STJ, produzindo efeitos civis no Brasil equiparada ao casamento para fins sucessórios e patrimoniais, ainda que a legislação brasileira não reconheça a união estável como ato solene.",
+          "sintese": "A sentença estrangeira que reconhece união estável é registrável no cartório de pessoas naturais mediante homologação prévia pelo Superior Tribunal de Justiça, o que confere efeitos jurídicos no Brasil para fins sucessórios, patrimoniais e previdenciários, evitando a necessidade de nova demanda no país.",
           "relevancia": 0.95
         }
       ]
