@@ -1,26 +1,12 @@
 {
-  "edicao": 54,
-  "geradoEm": "2026-12-21T20:04:56.268Z",
+  "edicao": 55,
+  "geradoEm": "2026-12-28T21:22:37.454Z",
   "periodo": {
-    "inicio": "2026-11-21",
-    "fim": "2026-12-21"
+    "inicio": "2026-11-28",
+    "fim": "2026-12-28"
   },
-  "totalItens": 23,
+  "totalItens": 13,
   "temas": [
-    {
-      "tema": "ALIENACAO FIDUCIARIA",
-      "itens": [
-        {
-          "titulo": "Cobrança de IPTU em imóvel com alienação fiduciária é tema do Rádio Decidendi",
-          "fonte": "stj",
-          "fonteNome": "STJ",
-          "data": "2026-11-26",
-          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-Cobranca-de-IPTU-em-imovel-com-alienacao-fiduciaria-e-tema-do-Radio-Decidendi.aspx",
-          "sintese": "A alienação fiduciária não transfere responsabilidade tributária ao credor fiduciário pelo IPTU antes da consolidação da propriedade, permanecendo o devedor fiduciante como sujeito passivo. A decisão afasta a responsabilidade solidária do credor até a efetiva retomada do imóvel, protegendo instituições financeiras de ônus tributários durante a garantia real e simplificando a gestão administrativa de operações de crédito com garantia imobiliária.",
-          "relevancia": 0.95
-        }
-      ]
-    },
     {
       "tema": "AVERBACAO",
       "itens": [
@@ -28,9 +14,9 @@
           "titulo": "A averbação de saneamento na matrícula do imóvel - Provimento 195/25 CNJ",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/443728/averbacao-de-saneamento-na-matricula-do-imovel--provimento-195-25-cnj",
-          "sintese": "A averbação de saneamento prevista no Provimento 195/25 do CNJ permite o registro de correções e regularizações de vícios formais na matrícula imobiliária sem necessidade de nova escritura, eliminando custos e agilizando a limpeza do registro e a segurança jurídica do proprietário. Trata-se de instrumento crucial para resolver inconsistências registrais que antes demandavam processos judiciais ou ações custosas, impactando diretamente na eficiência do sistema registral e na diminuição de litígios imobiliários.",
+          "sintese": "A averbação de saneamento prevista no Provimento 195/25 CNJ permite registrar na matrícula do imóvel a correção de vícios e irregularidades documentais sem cancelar o registro original, conferindo segurança jurídica ao proprietário e agilizando procedimentos que antes exigiam ações judiciais, impactando significativamente a diminuição de litígios imobiliários e a facilitação de transações de propriedades com históricos documentais problemáticos.",
           "relevancia": 0.95
         }
       ]
@@ -42,92 +28,10 @@
           "titulo": "Cessão de precatórios: A resolução CNJ 705/26 protege o cedente ou o cessionário?",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470064/cessao-de-precatorios-a-resolucao-cnj-705-26-protege-o-cedente",
-          "sintese": "A Resolução CNJ 705/26 estrutura a cessão de precatórios priorizando proteções ao cedente através de requisitos de transparência, consentimento informado e limitações negociais, mas simultaneamente garante segurança jurídica ao cessionário via registro obrigatório e vinculação perante a Fazenda Pública, criando um sistema equilibrado onde ambas as partes recebem proteções específicas conforme seu papel na operação, impactando diretamente na liquidez do crédito precatório e na confiabilidade do mercado de cessões.",
+          "sintese": "A Resolução CNJ 705/26 estabelece salvaguardas equilibradas para ambas as partes, mas prioriza a proteção do cedente através de requisitos de transparência, vedação de práticas abusivas e limitação de descontos, enquanto garante ao cessionário segurança jurídica na transferência e previsibilidade do fluxo de recebimento, sendo seu impacto prático a redução de litígios em cessões de precatórios e o acesso facilitado ao crédito para credores originários sem exposição a cláusulas leoninas.",
           "relevancia": 0.85
-        }
-      ]
-    },
-    {
-      "tema": "CORREGEDORIA",
-      "itens": [
-        {
-          "titulo": "O Livro Diário Auxiliar Sob Lente Fiscal: O provimento CNJ 259/26, a fiscalização da \"conformidade tributária\" e os limites da competência correicional sobre notários e registradores",
-          "fonte": "migalhas1",
-          "fonteNome": "Migalhas NR",
-          "data": "2026-12-21",
-          "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/468952/o-livro-diario-auxiliar-sob-lente-fiscal-o-provimento-cnj-259-26",
-          "sintese": "SÍNTESE O Provimento CNJ 259/26 extrapola a competência correicional ao impor fiscalização de \"conformidade tributária\" sobre notários e registradores, invadindo atribuição privativa da Receita Federal e violando a autonomia administrativa desses profissionais liberais, gerando conflito entre a soberania tributária estatal e o poder de polícia cartorário.",
-          "relevancia": 0.85
-        },
-        {
-          "titulo": "Comunicado CGJ nº 421/2020 - Comunica aos respons&aacute;veis pelas unidades dos Servi&ccedil;os Extrajudiciais de Notas e de Reg",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Comunicado CGJ nº 421/2020 prorrogou até 14 de junho de 2020 os Provimentos 07/2020 e 08/2020, mantendo em vigor normas extraordinárias para os serviços extrajudiciais de notas e registro em São Paulo, o que impactou diretamente a continuidade dos procedimentos notariais e registrais durante o período crítico de pandemia. A prorrogação estabeleceu segurança jurídica para a operacionalidade dos cartórios, evitando descontinuidade em atos públicos essenciais à sociedade.",
-          "relevancia": 0.85
-        },
-        {
-          "titulo": "Comunicado CGJ nº 377/2020 - - Comunica aos respons&aacute;veis pelas unidades dos Servi&ccedil;os Extrajudiciais de Notas e de R",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Comunicado CGJ nº 377/2020 prorrogou até 31 de maio de 2020 a vigência dos Provimentos 07/2020 e 08/2020, mantendo em vigor normas extraordinárias para os serviços extrajudiciais de notas e registro no Estado de São Paulo, o que impacta diretamente nas obrigações procedimentais e prazos dos tabeliães e oficiais de registro durante o período de crise sanitária.",
-          "relevancia": 0.85
-        },
-        {
-          "titulo": "Publicação CGJ nº 62653/2025 - Parecer 205/2025- E - Ementa: SERVIÇO REGISTRAL E NOTARIAL - COMPETÊNCIA PARA APURAÇÃO DE FALTA FUNC",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A Corregedoria fixou que a apuração de falta funcional cometida por titular em exercício de interinidade é competência do Corregedor Permanente da serventia vaga, não do corregedor geral, seguindo precedentes aplicáveis a interventores, estabelecendo parâmetros claros para evitar conflitos de competência e assegurar eficácia do procedimento disciplinar no serviço registral e notarial.",
-          "relevancia": 0.95
-        },
-        {
-          "titulo": "Publicação CGJ nº 162/2025 - PLANO DE GESTÃO - PROCESSO Nº 2025/147964 - SÃO PAULO - CORREGEDORIA GERAL DA JUSTIÇA DO ESTADO DE S",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A Publicação CGJ nº 162/2025 estabelece diretrizes de gestão administrativa para a Corregedoria Geral da Justiça de São Paulo, impactando a supervisão e fiscalização das serventias extrajudiciais e cartórios do Estado. O plano de gestão vincula os procedimentos notariais e registrais às metas e controles de desempenho definidos pela administração judiciária, afetando prazos, protocolos e prestação de serviços notariais.",
-          "relevancia": 0.85
-        },
-        {
-          "titulo": "Publicação CGJ nº 13/2025 - Provimento CG Nº 13/2025 - Acrescenta os subitens 9.2, 9.3, 9.4, 9.5, 9.6 e 9.7 no Capítulo XIV do T",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A CGJ publicou provimento regulamentando o procedimento administrativo para apuração de invalidez de cartório, formalizando rito específico que estabelece direitos processuais do titulário e critérios de julgamento. O impacto prático é significativo pois confere segurança jurídica ao processo de cassação/destituição, evitando arbitrariedades e permitindo defesa técnica adequada do cartorário atingido.",
-          "relevancia": 0.85
-        },
-        {
-          "titulo": "Publicação CGJ nº 4/2025 - PROVIMENTO CGJ Nº 04/2025 - Altera a redação do subitem 14.6 para 14.5.1, altera a redação do subite",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "O Provimento CGJ nº 04/2025 estende a obrigatoriedade de provisionamento anual de verbas trabalhistas (13º salário, férias, encargos) aos delegatários de serviços notariais e de registro, igualando-os aos tabeliães proprietários e eliminando distinção anterior que os dispensava dessa provisão. Na prática, impõe maior rigor contábil-financeiro sobre delegatários, aumentando suas obrigações de conformidade com potencial impacto sobre a sustentabilidade econômica de pequenas delegações.",
-          "relevancia": 0.95
-        }
-      ]
-    },
-    {
-      "tema": "DESAPROPRIACAO",
-      "itens": [
-        {
-          "titulo": "STJ afasta prescrição em ação de R$ 141 mi contra Terracap e Caesb envolvendo área da Fazenda Sarandy",
-          "fonte": "stj",
-          "fonteNome": "STJ",
-          "data": "2026-11-27",
-          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/27112026-STJ-afasta-prescricao-em-acao-de-R--141-mi-contra-Terracap-e-Caesb-envolvendo-area-da-Fazenda-Sarandy-.aspx",
-          "sintese": "A ocupação parcial por ente público não interrompe a contagem de prazo prescricional para indenização de desapropriação indireta do imóvel como um todo, cabendo aguardar a restrição completa ao direito de propriedade para início da prescrição. Impacto prático: proprietários de grandes extensões desapropriadas progressivamente não perdem direito indenizatório enquanto mantiverem alguma utilização da área, ampliando prazos para reclamação de valores milionários.",
-          "relevancia": 0.95
         }
       ]
     },
@@ -138,23 +42,9 @@
           "titulo": "Doação com direito de acrescer entre irmãos: O planejamento familiar e sucessório pela via notarial e o reconhecimento da sua registrabilidade pela 1ª vara de Registros Públicos de São Paulo",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470579/doacao-com-direito-de-acrescer-entre-irmaos-o-planejamento-familiar",
-          "sintese": "A doação com direito de acrescer entre irmãos, formalizada por instrumento notarial, constitui mecanismo legítimo de planejamento sucessório registrável no Cartório de Registros de Imóveis, permitindo que a quota do donatário falecido acresça automaticamente aos demais, contornando a sucessão legítima e evitando custos com inventário. O reconhecimento dessa registrabilidade pela magistratura paulista consolida segurança jurídica para operações imobiliárias e facilita a transmissão patrimonial entre parentes conforme vontade expressa em documento",
-          "relevancia": 0.95
-        }
-      ]
-    },
-    {
-      "tema": "EMOLUMENTOS",
-      "itens": [
-        {
-          "titulo": "Publicação CGJ nº 68376/2024 - EMENTA - EXTRAJUDICIAL. PEDIDO DE PROVIDÊNCIAS. CARTÓRIOS DE PROTESTO. EX-TABELIÃES INTERINOS. EMOLU",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A decisão reconhece o direito de ex-tabeliães interinos perceberem emolumentos de atos tributáveis praticados com postergação de pagamento, aplicando o teto remuneratório independentemente da data do ato, modulando retroativamente os efeitos da Repercussão Geral 779. O impacto prático é significativo: regulariza o recebimento de valores postergados por serventuários já afastados e estabelece segurança jurídica sobre a incidência de teto em períodos anteriores a agosto de 2020.",
+          "sintese": "A doação com direito de acrescer entre irmãos, formalizada por escritura pública perante notário, constitui instrumento válido de planejamento sucessório registrável no cartório de imóveis, conforme reconhecido pela 1ª Vara de Registros Públicos de São Paulo, permitindo que o bem retorne ao irmão sobrevivente em caso de morte, evitando a divisão hereditária e garantindo segurança jurídica ao pacto familiar.",
           "relevancia": 0.95
         }
       ]
@@ -166,9 +56,9 @@
           "titulo": "Quem garante o lastro? O Registro de Títulos e Documentos como concentrador oficial dos ônus sobre bens móveis para a tokenização e a reconciliação de gravames",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469235/quem-garante-o-lastro-o-registro-de-titulos-e-documentos",
-          "sintese": "O Registro de Títulos e Documentos funciona como repositório oficial centralizado dos gravames (ônus) sobre bens móveis, fornecendo lastro fidedigno essencial para tokenização de ativos e reconciliação de múltiplas obrigações, já que sua natureza constitutiva garante autenticidade, liquidez e segurança jurídica aos credores e ao mercado digital de valores mobiliários.",
+          "sintese": "Síntese: O Registro de Títulos e Documentos funciona como repositório oficial centralizado de gravames sobre bens móveis, fornecendo o lastro documentado essencial para operações de tokenização e garantindo a reconciliação confiável de ônus, o que reduz riscos de dupla vinculação e fraudes em economia digital de ativos.",
           "relevancia": 0.95
         }
       ]
@@ -180,9 +70,9 @@
           "titulo": "Herança digital: Inventariante digital e bens digitais patrimoniais e existenciais",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/461070/heranca-digital-inventariante-digital-e-bens-digitais-patrimoniais",
-          "sintese": "Herança digital representa desafio registral contemporâneo quanto ao inventário e transmissão de bens intangíveis (contas, criptomoedas, dados pessoais) e direitos existenciais (perfis em redes sociais, e-mails), exigindo figura do inventariante digital com poderes específicos para localizar, acessar e distribuir o patrimônio digital falecido, impactando diretamente na segurança jurídica sucessória e na necessidade de regulamentação clara sobre acesso a senhas, direitos de titularidade e valoração de bens digitais para fins de partilha.",
+          "sintese": "A herança digital envolve a sucessão de bens patrimoniais (criptomoedas, domínios, contas de e-mail) e existenciais (redes sociais, perfis) do falecido, exigindo figura do inventariante digital com poderes específicos para localizar, acessar e transmitir esses ativos conforme a vontade expressa ou legislação sucessória aplicável, impactando a prática notarial e registral contemporânea pela necessidade de documentação e protocolização de bens imateriais até então não contemplados formalmente.",
           "relevancia": 0.95
         }
       ]
@@ -194,24 +84,19 @@
           "titulo": "Ars Notariae: Os notários na literatura e a literatura dos notários",
           "fonte": "migalhas1",
           "fonteNome": "Migalhas NR",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/470155/ars-notariae-os-notarios-na-literatura-e-a-literatura-dos-notarios",
-          "sintese": "O notário é o profissional dotado de fé pública que redige, autentica e garante a existência, validade e conteúdo de atos e negócios jurídicos, conferindo presunção de verdade aos documentos por ele lavrados, o que torna seus instrumentos públicos aptos à execução direta e dispensa prova quanto aos fatos nele descritos. Sua importância prática reside na segurança jurídica que proporciona às transações, reduzindo litígios e garantindo a eficácia imediata dos atos registrados.",
+          "sintese": "Síntese de Verbete - Ars Notariae O notário, como profissional qualificado do direito, historicamente consolidou-se através da Ars Notariae (arte notarial), um conjunto sistematizado de regras técnicas e formais que legitimam seus atos com força pública, impactando praticamente na segurança jurídica dos negócios privados e na autenticidade incontestável dos documentos notariais perante terceiros e órgãos jurisdicionais.",
           "relevancia": 0.85
-        }
-      ]
-    },
-    {
-      "tema": "OFICIAL DE REGISTRO",
-      "itens": [
+        },
         {
-          "titulo": "Publicação CGJ nº 23/2025 - PORTARIA Nº 23/2025 - EM SUBSTITUIÇÃO A PORTARIA nº 264/2024 - MOGI DAS CRUZES - OFICIAL DE REGISTRO",
-          "fonte": "tjsp_ext",
-          "fonteNome": "TJSP Extrajud",
-          "data": "2026-12-21",
-          "url": "https://extrajudicial.tjsp.jus.br/pexPtl/consultarComunicadosEmDestaque.do",
-          "sintese": "A portaria designa oficial interino para responder pelo Registro Civil de Mogi das Cruzes durante vacância da sede, substituindo normativa anterior e garantindo continuidade administrativa e prestação de serviços notariais à população. O impacto prático é assegurar a validade dos atos registrais e evitar prejuízos aos interessados pela interrupção funcional do cartório.",
-          "relevancia": 0.95
+          "titulo": "Prescrição disciplinar dos notários e registradores à luz da lei 15.509/26: Infrações instantâneas e permanentes e retroatividade da nova disciplina",
+          "fonte": "migalhas1",
+          "fonteNome": "Migalhas NR",
+          "data": "2026-12-28",
+          "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/469864/prescricao-disciplinar-de-notarios-efeitos-da-lei-15-509-26",
+          "sintese": "A Lei 15.509/26 estabelece prazos prescricionais diferenciados para infrações disciplinares de notários e registradores conforme sua natureza (instantâneas prescrevem em menor prazo; permanentes, enquanto perduram), aplicando-se retroativamente aos processos em curso, o que impacta diretamente na responsabilização desses profissionais ao reduzir a janela temporal de punição administrativa mesmo para condutas anteriores à vigência da lei.",
+          "relevancia": 0.85
         }
       ]
     },
@@ -219,12 +104,12 @@
       "tema": "PENHORA",
       "itens": [
         {
-          "titulo": "Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas",
-          "fonte": "stj",
-          "fonteNome": "STJ",
-          "data": "2026-11-30",
-          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
-          "sintese": "A Corte Especial do STJ definirá se a impenhorabilidade de até 40 salários-mínimos em instituições financeiras (CPC, art. 833, X) aplica-se a pessoas jurídicas, estabelecendo precedente vinculante que resolverá controvérsia atual sobre a extensão da proteção patrimonial mínima, impactando significativamente a satisfação de créditos contra empresas e a segurança jurídica nas execuções.",
+          "titulo": "Demora para converter bens em dinheiro não autoriza nova penhora",
+          "fonte": "conjur",
+          "fonteNome": "ConJur",
+          "data": "2026-12-28",
+          "url": "https://conjur.com.br/2026-dez-28/demora-para-converter-bens-em-dinheiro-nao-autoriza-nova-penhora/",
+          "sintese": "A penhora subsequente é vedada quando a primeira já garante suficientemente o juízo, sendo inadmissível duplicar constrições sob o argumento de demora na conversão em dinheiro, que não constitui hipótese legal do CPC art. 851 para nova execução. Essa regra impede execuções excessivas e protege o devedor contra constrangimentos desnecessários, garantindo proporcionalidade processual.",
           "relevancia": 0.95
         }
       ]
@@ -236,9 +121,9 @@
           "titulo": "A publicidade registral como epicentro da aquisição da propriedade: Análise da sobreposição de aquisições originárias",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/432159/publicidade-registral-como-epicentro-da-aquisicao-da-propriedade",
-          "sintese": "PUBLICIDADE REGISTRAL A publicidade registral constitui o pressuposto essencial para a aquisição originária de propriedade imóvel, operando como mecanismo de certeza jurídica que resolve conflitos de sobreposição mediante a prioridade temporal do registro, impedindo que múltiplas aquisições originárias recaiam sobre o mesmo bem e gerando segurança nas operações imobiliárias através da presunção de legitimidade conferida ao primeiro registrado.",
+          "sintese": "A publicidade registral é o critério decisório que resolve conflitos entre aquisições originárias concorrentes (usucapião, ocupação, acessão), pois o primeiro registro válido constitui a propriedade e extingue direitos pretéritos sobre o mesmo bem, impedindo na prática que múltiplos adquirentes originários se sobreponham e gerando segurança jurídica e previsibilidade nas relações patrimoniais.",
           "relevancia": 0.95
         }
       ]
@@ -250,18 +135,18 @@
           "titulo": "Controle concentrado e regularização fundiária urbana: Os efeitos urbanísticos das ADIns contra a lei 13.465/17",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/456639/controle-e-regularizacao-fundiaria-urbana-adin-contra-a-lei-13-465-17",
-          "sintese": "Síntese - Regularização Fundiária A Lei 13.465/17 estabeleceu mecanismos simplificados de registro e formalização de propriedades urbanas informais, mas enfrentou questionamentos via ações diretas de inconstitucionalidade que podem restringir sua eficácia ao impor requisitos de conformidade urbanística e ambiental, impactando a segurança jurídica de milhões de ocupantes e a viabilidade econômica dos projetos de regularização em áreas consolidadas.",
+          "sintese": "A regularização fundiária urbana pela Lei 13.465/17 sofre controle concentrado via ADIs que questionam sua constitucionalidade, gerando insegurança jurídica sobre a validade dos registros realizados e impactando diretamente a segurança das aquisições imobiliárias, pois decisões do STF podem invalidar títulos já registrados em cartório. O ponto central é a tensão entre a política de legalização de ocupações urbanas e o respeito a direitos proprietários, afetando a eficácia prática do sistema registral notarial que depende de estabilidade normativa",
           "relevancia": 0.95
         },
         {
           "titulo": "Regularização fundiária rural, registro imobiliário e controle constitucional da Lei 13.465/17",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/454650/regularizacao-fundiaria-rural-registro-e-controle-da-lei-13-465-17",
-          "sintese": "A Lei 13.465/17 permite a regularização fundiária de áreas rurais ocupadas, transferindo propriedade sem leilão mediante registro direto no cartório, mas sofre questionamentos constitucionais sobre violação do direito de propriedade originária e princípios de publicidade registral. O impacto prático é a aceleração da titularação de possuidores de boa-fé em terras públicas e privadas, porém com risco de insegurança jurídica caso o controle de constitucionalidade declare nulidades parciais do procedimento.",
+          "sintese": "A Lei 13.465/17 permite a regularização de posses rurais mediante registro simplificado, dispensando a escritura pública tradicional e transferindo o controle para cartórios, o que gera tensão entre a segurança jurídica e risco de violação do direito de propriedade originária, demandando revisão judicial de atos registrais para compatibilização com garantias constitucionais. O impacto prático é a aceleração da titulação de pequenos possuidores rurais, mas com possibilidade de invalidação registral se comprovado vício originário ou direito preferencial do proprietário anterior.",
           "relevancia": 0.95
         }
       ]
@@ -273,9 +158,9 @@
           "titulo": "CNJ institui Câmara de Conformidade de Precatórios para prevenir irregularidades e ampliar segurança jurídica",
           "fonte": "cnj",
           "fonteNome": "CNJ Noticias",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.cnj.jus.br/cnj-institui-camara-de-conformidade-de-precatorios-para-prevenir-irregularidades-e-ampliar-seguranca-juridica/",
-          "sintese": "SÍNTESE: A criação da Câmara de Conformidade de Precatórios pelo CNJ centraliza a fiscalização e padronização dos procedimentos de pagamento de precatórios, eliminando irregularidades administrativas e conferindo maior previsibilidade jurídica aos credores da Fazenda Pública, ao garantir conformidade com normas legais e prazos estabelecidos. O impacto prático é a redução de litígios, agilização na satisfação de créditos judiciais e fortalecimento da confiança no sistema judiciário.",
+          "sintese": "A criação da Câmara de Conformidade de Precatórios pelo CNJ reforça a segurança jurídica ao estabelecer mecanismos preventivos contra irregularidades na execução de sentenças contra a Fazenda Pública, reduzindo litígios futuros e garantindo maior previsibilidade nas relações entre credores públicos e administração. Na prática, acelera a satisfação de créditos judiciais e restaura a confiança nas instituições ao combater fraudes e desvios procedimentais que historicamente prejudicavam credores.",
           "relevancia": 0.75
         }
       ]
@@ -287,9 +172,9 @@
           "titulo": "Registrabilidade da sentença estrangeira de união estável",
           "fonte": "migalhas2",
           "fonteNome": "Registralhas",
-          "data": "2026-12-21",
+          "data": "2026-12-28",
           "url": "https://www.migalhas.com.br/coluna/registralhas/431121/registrabilidade-da-sentenca-estrangeira-de-uniao-estavel",
-          "sintese": "A sentença estrangeira que reconhece união estável é registrável em Cartório de Registro de Imóveis após homologação pelo STJ, gerando efeitos erga omnes e alterando o regime de bens retroativamente, o que impacta diretamente na sucessão e partilha de patrimônio do casal.",
+          "sintese": "A sentença estrangeira que reconhece união estável é registrável no Brasil mediante homologação pelo STJ, gerando efeitos no registro civil desde que haja interesse jurídico comprovado, pois confere status pessoal e direitos sucessórios que impactam o estado civil do indivíduo e obriga tabelionatos e cartórios a registrarem o reconhecimento para fins de prova pública da relação.",
           "relevancia": 0.95
         }
       ]
